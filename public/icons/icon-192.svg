@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="24" fill="#000"/>
+  <g transform="translate(96, 96)">
+    <path d="M0,-70 A70,70 0 1,1 -49.5,-49.5 L0,0 Z" fill="#FFE135"/>
+    <circle cx="-10" cy="-40" r="10" fill="#000"/>
+  </g>
+  <!-- Dots -->
+  <circle cx="160" cy="96" r="6" fill="#FFB8FF"/>
+  <circle cx="145" cy="60" r="4" fill="#FFB897"/>
+  <circle cx="145" cy="132" r="4" fill="#FFB897"/>
+</svg>
